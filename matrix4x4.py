@@ -5,7 +5,7 @@ Pipeline: Object Space -> World Space -> Camera Space -> Clip Space -> Screen Sp
 
 import math
 from typing import List, Tuple, Union, Optional
-from vector3 import Vector3  # Import your Vector3 from Module 1.1
+from vector3 import Vector3  # Import your Vector3
 
 Number = Union[int, float]
 
