@@ -1,11 +1,5 @@
 
 """
-Spatial AI Curriculum - Stage 1: Mathematical Foundations
-Module 1.2: Matrix4x4 Implementation (from scratch, no NumPy)
-
-This is the transformation engine. Every pixel you see in a game, AR app, or robot camera
-passes through a 4x4 matrix pipeline.
-
 Pipeline: Object Space -> World Space -> Camera Space -> Clip Space -> Screen Space
 """
 
